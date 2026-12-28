@@ -1,0 +1,200 @@
+/* إعدادات عامة */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Arial, sans-serif;
+    background-color: #f8f5f0;
+    color: #2b2b2b;
+    line-height: 1.6;
+}
+
+/* رأس الصفحة */
+.hero {
+    background: linear-gradient(135deg, #b91c1c, #7f1d1d);
+    color: #ffffff;
+    text-align: center;
+    padding: 40px 20px;
+    border-bottom: 5px solid #f59e0b;
+}
+
+.brand-name {
+    font-size: 2.5rem;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+    color: #fcd34d;
+}
+
+.subtitle {
+    font-size: 1.05rem;
+    margin-bottom: 22px;
+    opacity: 0.95;
+}
+
+/* أزرار الاتصال والواتساب */
+.action-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+}
+
+.btn {
+    display: inline-block;
+    text-decoration: none;
+    padding: 12px 20px;
+    border-radius: 30px;
+    font-weight: bold;
+    font-size: 0.95rem;
+    transition: transform 0.2s, opacity 0.2s;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    opacity: 0.92;
+}
+
+.btn-call {
+    background-color: #f59e0b;
+    color: #1f1f1f;
+}
+
+.btn-whatsapp {
+    background-color: #16a34a;
+    color: #ffffff;
+}
+
+/* شريط التنقل بين الأقسام */
+.categories-nav {
+    display: flex;
+    overflow-x: auto;
+    gap: 10px;
+    padding: 14px 16px;
+    background-color: #ffffff;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    justify-content: center;
+}
+
+.categories-nav a {
+    text-decoration: none;
+    color: #7f1d1d;
+    background-color: #fef3c7;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 0.9rem;
+    white-space: nowrap;
+}
+
+.categories-nav a:hover {
+    background-color: #b91c1c;
+    color: #ffffff;
+}
+
+/* حاوية القائمة */
+.menu-container {
+    max-width: 900px;
+    margin: 25px auto;
+    padding: 0 16px;
+}
+
+.menu-section {
+    margin-bottom: 35px;
+    scroll-margin-top: 75px;
+}
+
+.section-title {
+    font-size: 1.5rem;
+    color: #991b1b;
+    margin-bottom: 15px;
+    padding-bottom: 6px;
+    border-bottom: 2px solid #f59e0b;
+}
+
+/* شبكة الأصناف */
+.items-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 14px;
+}
+
+.menu-card {
+    background-color: #ffffff;
+    padding: 16px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-right: 4px solid #b91c1c;
+}
+
+.item-info h3 {
+    font-size: 1.05rem;
+    color: #1f2937;
+    margin-bottom: 4px;
+}
+
+.item-info p {
+    font-size: 0.85rem;
+    color: #6b7280;
+}
+
+.price {
+    font-weight: bold;
+    color: #b91c1c;
+    background-color: #fee2e2;
+    padding: 6px 10px;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    white-space: nowrap;
+    margin-right: 10px;
+}
+
+/* تذييل الصفحة */
+.footer {
+    background-color: #1f2937;
+    color: #f3f4f6;
+    text-align: center;
+    padding: 25px 16px;
+    margin-top: 40px;
+}
+
+.footer-brand {
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: #fcd34d;
+    margin-bottom: 8px;
+}
+
+.footer a {
+    color: #fcd34d;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.footer .note {
+    font-size: 0.85rem;
+    color: #d1d5db;
+    margin-top: 8px;
+}
+
+/* تحسين العرض على شاشات الهواتف الصغيرة */
+@media (max-width: 600px) {
+    .brand-name {
+        font-size: 2rem;
+    }
+    .categories-nav {
+        justify-content: flex-start;
+    }
+}
